@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="PoliPrestamos.Views.LoginPage"
+             NavigationPage.HasNavigationBar="False"
+             BackgroundColor="White">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="28"
+                             Spacing="18"
+                             VerticalOptions="Center">
+
+            <VerticalStackLayout Spacing="4" Margin="0,0,0,18">
+                <Label Text="PoliPréstamos"
+                       FontSize="32"
+                       FontAttributes="Bold"
+                       TextColor="#111827"
+                       HorizontalOptions="Center" />
+                <Label Text="Iniciar sesión"
+                       FontSize="16"
+                       TextColor="#374151"
+                       HorizontalOptions="Center" />
+            </VerticalStackLayout>
+
+            <!-- Outlined Input 1: Correo institucional -->
+            <Grid>
+                <Border Margin="0,8,0,0"
+                        StrokeShape="RoundRectangle 8"
+                        Stroke="#6B7280"
+                        StrokeThickness="1.2"
+                        BackgroundColor="White"
+                        Padding="12,4">
+                    <Entry x:Name="TxtCorreo"
+                           Placeholder="ejemplo@epn.edu.ec"
+                           Keyboard="Email"
+                           Text="ejemplo@epn.edu.ec"
+                           TextColor="#111827"
+                           FontSize="15" />
+                </Border>
+                <Label Text="Correo institucional"
+                       FontSize="12"
+                       TextColor="#4B5563"
+                       BackgroundColor="White"
+                       Padding="6,0"
+                       Margin="12,0,0,0"
+                       HorizontalOptions="Start"
+                       VerticalOptions="Start" />
+            </Grid>
+
+            <!-- Outlined Input 2: Contraseña con ícono vectorial de ojo -->
+            <Grid>
+                <Border Margin="0,8,0,0"
+                        StrokeShape="RoundRectangle 8"
+                        Stroke="#6B7280"
+                        StrokeThickness="1.2"
+                        BackgroundColor="White"
+                        Padding="12,4,8,4">
+                    <Grid ColumnDefinitions="*, Auto" VerticalOptions="Center">
+                        <Entry x:Name="TxtContrasena"
+                               Grid.Column="0"
+                               Placeholder="••••••••"
+                               IsPassword="True"
+                               Text="1234567890"
+                               TextColor="#111827"
+                               FontSize="15" />
+
+                        <Border Grid.Column="1"
+                                StrokeThickness="0"
+                                BackgroundColor="Transparent"
+                                WidthRequest="36"
+                                HeightRequest="36"
+                                VerticalOptions="Center">
+                            <Border.GestureRecognizers>
+                                <TapGestureRecognizer Tapped="OnTogglePasswordTapped" />
+                            </Border.GestureRecognizers>
+                            <Path Data="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z"
+                                  Fill="#4B5563"
+                                  Aspect="Uniform"
+                                  WidthRequest="20"
+                                  HeightRequest="20"
+                                  HorizontalOptions="Center"
+                                  VerticalOptions="Center" />
+                        </Border>
+                    </Grid>
+                </Border>
+                <Label Text="Contraseña"
+                       FontSize="12"
+                       TextColor="#4B5563"
+                       BackgroundColor="White"
+                       Padding="6,0"
+                       Margin="12,0,0,0"
+                       HorizontalOptions="Start"
+                       VerticalOptions="Start" />
+            </Grid>
+
+            <!-- Botón Píldora Azul Marino -->
+            <Button Text="Ingresar"
+                    BackgroundColor="#0F3868"
+                    TextColor="White"
+                    FontSize="16"
+                    FontAttributes="Bold"
+                    CornerRadius="25"
+                    HeightRequest="50"
+                    Margin="0,12,0,0"
+                    Clicked="OnIngresarClicked" />
+
+            <!-- Enlace inferior -->
+            <Label Text="Olvidé mi contraseña"
+                   FontSize="13.5"
+                   FontAttributes="Bold"
+                   TextColor="#0F3868"
+                   HorizontalOptions="Center"
+                   Margin="0,4,0,0">
+                <Label.GestureRecognizers>
+                    <TapGestureRecognizer Tapped="OnOlvideContrasenaTapped" />
+                </Label.GestureRecognizers>
+            </Label>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

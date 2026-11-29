@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="PoliPrestamos.Views.FormularioPage"
+             NavigationPage.HasNavigationBar="False"
+             BackgroundColor="White">
+
+    <Grid RowDefinitions="Auto, *">
+
+        <!-- TOP APP BAR AZUL MARINO (#0F3868) con flecha atrás -->
+        <Grid Grid.Row="0"
+              ColumnDefinitions="Auto, *"
+              BackgroundColor="#0F3868"
+              Padding="14,16"
+              ColumnSpacing="12">
+
+            <Border Grid.Column="0"
+                    StrokeThickness="0"
+                    BackgroundColor="Transparent"
+                    WidthRequest="36"
+                    HeightRequest="36"
+                    VerticalOptions="Center">
+                <Border.GestureRecognizers>
+                    <TapGestureRecognizer Tapped="OnVolverTapped" />
+                </Border.GestureRecognizers>
+                <Path Data="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"
+                      Fill="White"
+                      Aspect="Uniform"
+                      WidthRequest="20"
+                      HeightRequest="20"
+                      HorizontalOptions="Center"
+                      VerticalOptions="Center" />
+            </Border>
+
+            <Label Grid.Column="1"
+                   Text="PoliPréstamos"
+                   FontSize="21"
+                   FontAttributes="Bold"
+                   TextColor="White"
+                   VerticalOptions="Center" />
+        </Grid>
+
+        <ScrollView Grid.Row="1">
+            <VerticalStackLayout Padding="22,18,22,26" Spacing="16">
+
+                <Label x:Name="LblCabecera"
+                       Text="Solicitud"
+                       FontSize="28"
+                       FontAttributes="Bold"
+                       TextColor="#111827" />
+
+                <!-- Outlined Input 1: Artículo -->
+                <Grid>
+                    <Border Margin="0,8,0,0"
+                            StrokeShape="RoundRectangle 8"
+                            Stroke="#0F3868"
+                            StrokeThickness="1.8"
+                            BackgroundColor="White"
+                            Padding="12,3">
+                        <Entry x:Name="TxtArticulo"
+                               Placeholder="Ej: Cable HDMI, Regleta..."
+                               TextColor="#111827"
+                               FontSize="15" />
+                    </Border>
+                    <Label Text="Artículo"
+                           FontSize="12"
+                           FontAttributes="Bold"
+                           TextColor="#0F3868"
+                           BackgroundColor="White"
+                           Padding="6,0"
+                           Margin="12,0,0,0"
+                           HorizontalOptions="Start"
+                           VerticalOptions="Start" />
+                </Grid>
+
+                <!-- Outlined Input 2: Estudiante -->
+                <Grid>
+                    <Border Margin="0,8,0,0"
+                            StrokeShape="RoundRectangle 8"
+                            Stroke="#6B7280"
+                            StrokeThickness="1.2"
+                            BackgroundColor="White"
+                            Padding="12,3">
+                        <Entry x:Name="TxtEstudiante"
+                               Placeholder="Ej: Juan Pérez"
+                               TextColor="#111827"
+                               FontSize="15" />
+                    </Border>
+                    <Label Text="Estudiante"
+                           FontSize="12"
+                           TextColor="#4B5563"
+                           BackgroundColor="White"
+                           Padding="6,0"
+                           Margin="12,0,0,0"
+                           HorizontalOptions="Start"
+                           VerticalOptions="Start" />
+                </Grid>
+
+                <!-- Selector rápido de ícono del equipo -->
+                <HorizontalStackLayout Spacing="8">
+                    <Border x:Name="ChipRegleta" StrokeShape="RoundRectangle 10" StrokeThickness="1" Padding="10,6">
+                        <Border.GestureRecognizers>
+                            <TapGestureRecognizer Tapped="OnIconoTapped" CommandParameter="REGLETA" />
+                        </Border.GestureRecognizers>
+                        <Label x:Name="LblChipRegleta" Text="Regleta" FontSize="12" FontAttributes="Bold" />
+                    </Border>
+
+                    <Border x:Name="ChipHdmi" StrokeShape="RoundRectangle 10" StrokeThickness="1" Padding="10,6">
+                        <Border.GestureRecognizers>
+                            <TapGestureRecognizer Tapped="OnIconoTapped" CommandParameter="HDMI" />
+                        </Border.GestureRecognizers>
+                        <Label x:Name="LblChipHdmi" Text="HDMI" FontSize="12" FontAttributes="Bold" />
+                    </Border>
+
+                    <Border x:Name="ChipLlave" StrokeShape="RoundRectangle 10" StrokeThickness="1" Padding="10,6">
+                        <Border.GestureRecognizers>
+                            <TapGestureRecognizer Tapped="OnIconoTapped" CommandParameter="LLAVE" />
+                        </Border.GestureRecognizers>
+                        <Label x:Name="LblChipLlave" Text="Llave" FontSize="12" FontAttributes="Bold" />
+                    </Border>
+
+                    <Border x:Name="ChipOtro" StrokeShape="RoundRectangle 10" StrokeThickness="1" Padding="10,6">
+                        <Border.GestureRecognizers>
+                            <TapGestureRecognizer Tapped="OnIconoTapped" CommandParameter="OTRO" />
+                        </Border.GestureRecognizers>
+                        <Label x:Name="LblChipOtro" Text="Otro" FontSize="12" FontAttributes="Bold" />
+                    </Border>
+                </HorizontalStackLayout>
+
+                <!-- FECHA DE DEVOLUCIÓN (Calendario visual + DatePicker nativo) -->
+                <VerticalStackLayout Spacing="6">
+                    <Grid ColumnDefinitions="*, Auto" VerticalOptions="Center">
+                        <Label Grid.Column="0"
+                               Text="Fecha de devolución"
+                               FontSize="13"
+                               TextColor="#4B5563"
+                               VerticalOptions="Center" />
+                        <DatePicker x:Name="DpFecha"
+                                    Grid.Column="1"
+                                    Format="dd/MM/yyyy"
+                                    FontSize="13"
+                                    TextColor="#0F3868"
+                                    DateSelected="OnDatePickerSelected" />
+                    </Grid>
+
+                    <!-- Cuadrícula del calendario mensual (L M M J V S D) -->
+                    <Border StrokeShape="RoundRectangle 14"
+                            StrokeThickness="0"
+                            BackgroundColor="#F1F4F9"
+                            Padding="12">
+                        <VerticalStackLayout Spacing="8">
+                            <Grid ColumnDefinitions="*, *, *, *, *, *, *">
+                                <Label Grid.Column="0" Text="L" FontSize="11" FontAttributes="Bold" TextColor="#4B5563" HorizontalOptions="Center" />
+                                <Label Grid.Column="1" Text="M" FontSize="11" FontAttributes="Bold" TextColor="#4B5563" HorizontalOptions="Center" />
+                                <Label Grid.Column="2" Text="M" FontSize="11" FontAttributes="Bold" TextColor="#4B5563" HorizontalOptions="Center" />
+                                <Label Grid.Column="3" Text="J" FontSize="11" FontAttributes="Bold" TextColor="#4B5563" HorizontalOptions="Center" />
+                                <Label Grid.Column="4" Text="V" FontSize="11" FontAttributes="Bold" TextColor="#4B5563" HorizontalOptions="Center" />
+                                <Label Grid.Column="5" Text="S" FontSize="11" FontAttributes="Bold" TextColor="#4B5563" HorizontalOptions="Center" />
+                                <Label Grid.Column="6" Text="D" FontSize="11" FontAttributes="Bold" TextColor="#4B5563" HorizontalOptions="Center" />
+                            </Grid>
+
+                            <Grid x:Name="GridDiasCalendario"
+                                  ColumnDefinitions="*, *, *, *, *, *, *"
+                                  RowDefinitions="32, 32, 32, 32, 32"
+                                  RowSpacing="2" />
+                        </VerticalStackLayout>
+                    </Border>
+                </VerticalStackLayout>
+
+                <!-- Switch: Carné en garantía -->
+                <Grid ColumnDefinitions="*, Auto" VerticalOptions="Center" Margin="0,4">
+                    <Label Grid.Column="0"
+                           Text="Carné en garantía"
+                           FontSize="15"
+                           FontAttributes="Bold"
+                           TextColor="#111827"
+                           VerticalOptions="Center" />
+                    <Switch x:Name="SwCarnet"
+                            Grid.Column="1"
+                            OnColor="#0F3868"
+                            ThumbColor="White" />
+                </Grid>
+
+                <!-- Botón Píldora Guardar -->
+                <Button x:Name="BtnGuardar"
+                        Text="Guardar"
+                        BackgroundColor="#0F3868"
+                        TextColor="White"
+                        FontSize="16"
+                        FontAttributes="Bold"
+                        CornerRadius="25"
+                        HeightRequest="50"
+                        Margin="0,6,0,0"
+                        Clicked="OnGuardarClicked" />
+
+            </VerticalStackLayout>
+        </ScrollView>
+    </Grid>
+</ContentPage>
