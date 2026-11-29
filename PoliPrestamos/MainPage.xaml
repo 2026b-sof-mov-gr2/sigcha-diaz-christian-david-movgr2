@@ -1,0 +1,351 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:models="clr-namespace:PoliPrestamos.Models"
+             x:Class="PoliPrestamos.MainPage"
+             NavigationPage.HasNavigationBar="False"
+             BackgroundColor="White">
+
+    <Grid RowDefinitions="Auto, Auto, *, Auto">
+
+        <!-- 1. TOP APP BAR AZUL MARINO (#0F3868) -->
+        <Grid Grid.Row="0"
+              ColumnDefinitions="*, Auto"
+              BackgroundColor="#0F3868"
+              Padding="20,16">
+
+            <Label Grid.Column="0"
+                   Text="PoliPréstamos"
+                   FontSize="21"
+                   FontAttributes="Bold"
+                   TextColor="White"
+                   VerticalOptions="Center" />
+
+            <!-- Lupa de búsqueda funcional -->
+            <Border Grid.Column="1"
+                    StrokeThickness="0"
+                    BackgroundColor="Transparent"
+                    WidthRequest="36"
+                    HeightRequest="36"
+                    VerticalOptions="Center">
+                <Border.GestureRecognizers>
+                    <TapGestureRecognizer Tapped="OnToggleBuscarTapped" />
+                </Border.GestureRecognizers>
+                <Path Data="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"
+                      Fill="White"
+                      Aspect="Uniform"
+                      WidthRequest="22"
+                      HeightRequest="22"
+                      HorizontalOptions="Center"
+                      VerticalOptions="Center" />
+            </Border>
+        </Grid>
+
+        <!-- Barra de búsqueda desplegable -->
+        <Border x:Name="BarraBusqueda"
+                Grid.Row="1"
+                IsVisible="False"
+                Margin="16,10,16,0"
+                StrokeShape="RoundRectangle 12"
+                Stroke="#CBD5E1"
+                StrokeThickness="1"
+                BackgroundColor="#F8FAFC"
+                Padding="12,2">
+            <Entry x:Name="TxtBuscar"
+                   Placeholder="Buscar por artículo o estudiante..."
+                   TextColor="#111827"
+                   TextChanged="OnBuscarTextChanged" />
+        </Border>
+
+        <!-- 2A. VISTA PESTAÑA 1: PRÉSTAMOS (CollectionView -> RecyclerView) -->
+        <Grid x:Name="VistaPrestamos" Grid.Row="2">
+            <CollectionView x:Name="ListaPrestamos"
+                            Margin="16,14,16,8"
+                            SelectionMode="None">
+                <CollectionView.ItemsLayout>
+                    <LinearItemsLayout Orientation="Vertical" ItemSpacing="14" />
+                </CollectionView.ItemsLayout>
+
+                <CollectionView.EmptyView>
+                    <VerticalStackLayout VerticalOptions="Center" HorizontalOptions="Center" Padding="32" Spacing="8">
+                        <Label Text="Sin préstamos registrados"
+                               FontSize="16"
+                               FontAttributes="Bold"
+                               TextColor="#374151"
+                               HorizontalOptions="Center" />
+                        <Label Text="Toca el botón + para agregar un préstamo."
+                               FontSize="13"
+                               TextColor="#6B7280"
+                               HorizontalOptions="Center" />
+                    </VerticalStackLayout>
+                </CollectionView.EmptyView>
+
+                <CollectionView.ItemTemplate>
+                    <DataTemplate x:DataType="models:Prestamo">
+                        <!-- Card estilo Material 3 (#E3E7EE tal cual el prototipo) -->
+                        <Border StrokeShape="RoundRectangle 16"
+                                StrokeThickness="0"
+                                BackgroundColor="#E3E7EE"
+                                Padding="16,14">
+                            <Border.Shadow>
+                                <Shadow Brush="Black" Offset="0,2" Radius="4" Opacity="0.08" />
+                            </Border.Shadow>
+
+                            <!-- Click en ítem -> Formulario Update -->
+                            <Border.GestureRecognizers>
+                                <TapGestureRecognizer Tapped="OnItemTapped" CommandParameter="{Binding .}" />
+                            </Border.GestureRecognizers>
+
+                            <Grid ColumnDefinitions="48, *, Auto" ColumnSpacing="14" VerticalOptions="Center">
+
+                                <!-- Ícono Vectorial del equipo -->
+                                <Path Grid.Column="0"
+                                      Data="{Binding IconoGeometry}"
+                                      Fill="#133B6B"
+                                      Aspect="Uniform"
+                                      WidthRequest="40"
+                                      HeightRequest="40"
+                                      HorizontalOptions="Center"
+                                      VerticalOptions="Center" />
+
+                                <!-- Título y Subtítulos -->
+                                <VerticalStackLayout Grid.Column="1" Spacing="2" VerticalOptions="Center">
+                                    <Label Text="{Binding Articulo}"
+                                           FontSize="16"
+                                           FontAttributes="Bold"
+                                           TextColor="#111827"
+                                           LineBreakMode="TailTruncation" />
+                                    <Label Text="{Binding TextoEstudiante}"
+                                           FontSize="13"
+                                           TextColor="#374151"
+                                           LineBreakMode="TailTruncation" />
+                                    <Label Text="{Binding TextoDevolucion}"
+                                           FontSize="13"
+                                           TextColor="#374151" />
+                                </VerticalStackLayout>
+
+                                <!-- Papelera Roja (Flujo Delete) -->
+                                <Border Grid.Column="2"
+                                        StrokeThickness="0"
+                                        BackgroundColor="Transparent"
+                                        WidthRequest="38"
+                                        HeightRequest="38"
+                                        VerticalOptions="Center">
+                                    <Border.GestureRecognizers>
+                                        <TapGestureRecognizer Tapped="OnEliminarTapped" CommandParameter="{Binding .}" />
+                                    </Border.GestureRecognizers>
+                                    <Path Data="M6 19c0 1.1.9 2 2 2h8c1.1 0 2-.9 2-2V7H6v12zM19 4h-3.5l-1-1h-5l-1 1H5v2h14V4z"
+                                          Fill="#B3261E"
+                                          Aspect="Uniform"
+                                          WidthRequest="20"
+                                          HeightRequest="20"
+                                          HorizontalOptions="Center"
+                                          VerticalOptions="Center" />
+                                </Border>
+
+                            </Grid>
+                        </Border>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+
+            <!-- FLOATING ACTION BUTTON (FAB) -->
+            <Border StrokeShape="RoundRectangle 14"
+                    StrokeThickness="0"
+                    BackgroundColor="#1A73E8"
+                    WidthRequest="56"
+                    HeightRequest="56"
+                    HorizontalOptions="End"
+                    VerticalOptions="End"
+                    Margin="20">
+                <Border.Shadow>
+                    <Shadow Brush="Black" Offset="0,4" Radius="8" Opacity="0.25" />
+                </Border.Shadow>
+                <Border.GestureRecognizers>
+                    <TapGestureRecognizer Tapped="OnFabTapped" />
+                </Border.GestureRecognizers>
+                <Path Data="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"
+                      Fill="White"
+                      Aspect="Uniform"
+                      WidthRequest="24"
+                      HeightRequest="24"
+                      HorizontalOptions="Center"
+                      VerticalOptions="Center" />
+            </Border>
+        </Grid>
+
+        <!-- 2B. VISTA PESTAÑA 2: USUARIO -->
+        <VerticalStackLayout x:Name="VistaUsuario"
+                             Grid.Row="2"
+                             IsVisible="False"
+                             Padding="24"
+                             Spacing="16"
+                             VerticalOptions="Center">
+            <Border StrokeShape="RoundRectangle 20"
+                    StrokeThickness="0"
+                    BackgroundColor="#E3E7EE"
+                    Padding="24">
+                <VerticalStackLayout Spacing="10" HorizontalOptions="Center">
+                    <Label Text="Administrador de Laboratorio"
+                           FontSize="18"
+                           FontAttributes="Bold"
+                           TextColor="#111827"
+                           HorizontalOptions="Center" />
+                    <Label Text="ejemplo@epn.edu.ec"
+                           FontSize="14"
+                           TextColor="#374151"
+                           HorizontalOptions="Center" />
+                    <Label x:Name="LblResumenUsuario"
+                           Text="3 préstamos activos en SQLite"
+                           FontSize="13"
+                           FontAttributes="Bold"
+                           TextColor="#0F3868"
+                           HorizontalOptions="Center" />
+                </VerticalStackLayout>
+            </Border>
+
+            <Button Text="Cerrar sesión"
+                    BackgroundColor="#B3261E"
+                    TextColor="White"
+                    FontAttributes="Bold"
+                    CornerRadius="24"
+                    HeightRequest="48"
+                    Clicked="OnCerrarSesionClicked" />
+        </VerticalStackLayout>
+
+        <!-- 2C. VISTA PESTAÑA 3: AJUSTES -->
+        <VerticalStackLayout x:Name="VistaAjustes"
+                             Grid.Row="2"
+                             IsVisible="False"
+                             Padding="24"
+                             Spacing="16">
+            <Label Text="Filtros y Datos Locales"
+                   FontSize="20"
+                   FontAttributes="Bold"
+                   TextColor="#111827" />
+
+            <Border StrokeShape="RoundRectangle 16"
+                    StrokeThickness="0"
+                    BackgroundColor="#E3E7EE"
+                    Padding="18">
+                <Grid ColumnDefinitions="*, Auto" VerticalOptions="Center">
+                    <Label Grid.Column="0"
+                           Text="Mostrar solo préstamos con carné"
+                           FontSize="14"
+                           FontAttributes="Bold"
+                           TextColor="#111827"
+                           VerticalOptions="Center" />
+                    <Switch x:Name="SwSoloCarnet"
+                            Grid.Column="1"
+                            OnColor="#0F3868"
+                            ThumbColor="White"
+                            Toggled="OnSoloCarnetToggled" />
+                </Grid>
+            </Border>
+
+            <Button Text="Restaurar datos de ejemplo (SQLite)"
+                    BackgroundColor="#0F3868"
+                    TextColor="White"
+                    FontAttributes="Bold"
+                    CornerRadius="24"
+                    HeightRequest="48"
+                    Clicked="OnRestaurarDatosClicked" />
+        </VerticalStackLayout>
+
+        <!-- 3. BOTTOM NAVIGATION BAR (Préstamos | Usuario | Ajustes) -->
+        <Border Grid.Row="3"
+                StrokeThickness="0"
+                BackgroundColor="#F3F5F8"
+                Padding="8,8,8,10">
+            <Grid ColumnDefinitions="*, *, *">
+
+                <!-- Tab 1: Préstamos -->
+                <VerticalStackLayout Grid.Column="0" Spacing="3" HorizontalOptions="Center">
+                    <VerticalStackLayout.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnTabTapped" CommandParameter="PRESTAMOS" />
+                    </VerticalStackLayout.GestureRecognizers>
+                    <Border x:Name="PillPrestamos"
+                            StrokeShape="RoundRectangle 14"
+                            StrokeThickness="0"
+                            BackgroundColor="#D2E3FC"
+                            WidthRequest="56"
+                            HeightRequest="30"
+                            HorizontalOptions="Center">
+                        <Path x:Name="IconPrestamos"
+                          Data="M 4 7 H 20 C 21.1 7 22 7.9 22 9 V 19 C 22 20.1 21.1 21 20 21 H 4 C 2.9 21 2 20.1 2 19 V 9 C 2 7.9 2.9 7 4 7 Z M 9 7 V 5 C 9 3.9 9.9 3 11 3 H 13 C 14.1 3 15 3.9 15 5 V 7 H 13 V 5 H 11 V 7 H 9 Z"
+                          Fill="#0F3868"
+                          Aspect="Uniform"
+                          WidthRequest="18"
+                          HeightRequest="18"
+                          HorizontalOptions="Center"
+                          VerticalOptions="Center" />
+                    </Border>
+                    <Label x:Name="LblPrestamos"
+                           Text="Préstamos"
+                           FontSize="12"
+                           FontAttributes="Bold"
+                           TextColor="#0F3868"
+                           HorizontalOptions="Center" />
+                </VerticalStackLayout>
+
+                <!-- Tab 2: Usuario -->
+                <VerticalStackLayout Grid.Column="1" Spacing="3" HorizontalOptions="Center">
+                    <VerticalStackLayout.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnTabTapped" CommandParameter="USUARIO" />
+                    </VerticalStackLayout.GestureRecognizers>
+                    <Border x:Name="PillUsuario"
+                            StrokeShape="RoundRectangle 14"
+                            StrokeThickness="0"
+                            BackgroundColor="Transparent"
+                            WidthRequest="56"
+                            HeightRequest="30"
+                            HorizontalOptions="Center">
+                        <Path x:Name="IconUsuario"
+                              Data="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"
+                              Fill="#4B5563"
+                              Aspect="Uniform"
+                              WidthRequest="18"
+                              HeightRequest="18"
+                              HorizontalOptions="Center"
+                              VerticalOptions="Center" />
+                    </Border>
+                    <Label x:Name="LblUsuario"
+                           Text="Usuario"
+                           FontSize="12"
+                           TextColor="#4B5563"
+                           HorizontalOptions="Center" />
+                </VerticalStackLayout>
+
+                <!-- Tab 3: Ajustes -->
+                <VerticalStackLayout Grid.Column="2" Spacing="3" HorizontalOptions="Center">
+                    <VerticalStackLayout.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnTabTapped" CommandParameter="AJUSTES" />
+                    </VerticalStackLayout.GestureRecognizers>
+                    <Border x:Name="PillAjustes"
+                            StrokeShape="RoundRectangle 14"
+                            StrokeThickness="0"
+                            BackgroundColor="Transparent"
+                            WidthRequest="56"
+                            HeightRequest="30"
+                            HorizontalOptions="Center">
+                        <Path x:Name="IconAjustes"
+                              Data="M 10.5 2 H 13.5 L 14 4.5 L 16 5.3 L 18 3.8 L 20.2 6 L 18.7 8 L 19.5 10 L 22 10.5 V 13.5 L 19.5 14 L 18.7 16 L 20.2 18 L 18 20.2 L 16 18.7 L 14 19.5 L 13.5 22 H 10.5 L 10 19.5 L 8 18.7 L 6 20.2 L 3.8 18 L 5.3 16 L 4.5 14 L 2 13.5 V 10.5 L 4.5 10 L 5.3 8 L 3.8 6 L 6 3.8 L 8 5.3 L 10 4.5 Z M 12 8.5 C 10.1 8.5 8.5 10.1 8.5 12 C 8.5 13.9 10.1 15.5 12 15.5 C 13.9 15.5 15.5 13.9 15.5 12 C 15.5 10.1 13.9 8.5 12 8.5 Z"
+                              Fill="#4B5563"
+                              Aspect="Uniform"
+                              WidthRequest="18"
+                              HeightRequest="18"
+                              HorizontalOptions="Center"
+                              VerticalOptions="Center" />
+                    </Border>
+                    <Label x:Name="LblAjustes"
+                           Text="Ajustes"
+                           FontSize="12"
+                           TextColor="#4B5563"
+                           HorizontalOptions="Center" />
+                </VerticalStackLayout>
+
+            </Grid>
+        </Border>
+
+    </Grid>
+</ContentPage>

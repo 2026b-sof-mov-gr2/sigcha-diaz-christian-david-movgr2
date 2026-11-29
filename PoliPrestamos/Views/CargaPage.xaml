@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="PoliPrestamos.Views.CargaPage"
+             NavigationPage.HasNavigationBar="False">
+
+    <ContentPage.Background>
+        <LinearGradientBrush StartPoint="0,0" EndPoint="0,1">
+            <GradientStop Color="#09274C" Offset="0.0" />
+            <GradientStop Color="#0F3868" Offset="0.55" />
+            <GradientStop Color="#144782" Offset="1.0" />
+        </LinearGradientBrush>
+    </ContentPage.Background>
+
+    <Grid RowDefinitions="*, Auto" Padding="32">
+
+        <VerticalStackLayout Grid.Row="0"
+                             VerticalOptions="Center"
+                             HorizontalOptions="Center"
+                             Spacing="18">
+
+            <!-- LOGO VECTORIAL: Candado + Libro Abierto (tal cual el prototipo) -->
+            <Grid WidthRequest="104" HeightRequest="96" HorizontalOptions="Center">
+                <!-- Arco del candado superior -->
+                <Path Data="M 33 44 V 27 C 33 16 67 16 67 27 V 44"
+                      Stroke="#9EC5F8"
+                      StrokeThickness="7"
+                      StrokeLineCap="Round" />
+
+                <!-- Libro abierto (páginas izquierda y derecha) -->
+                <Path Data="M 18 44 C 30 39 43 42 50 48 C 57 42 70 39 82 44 V 76 C 70 71 57 74 50 80 C 43 74 30 71 18 76 Z"
+                      Fill="#164B8A"
+                      Stroke="#FFFFFF"
+                      StrokeThickness="4.5"
+                      StrokeLineJoin="Round" />
+
+                <!-- Lomo central del libro -->
+                <Path Data="M 50 48 V 80"
+                      Stroke="#FFFFFF"
+                      StrokeThickness="3.5"
+                      StrokeLineCap="Round" />
+
+                <!-- Líneas de páginas / circuitos a la izquierda -->
+                <Path Data="M 26 54 H 41 M 26 61 H 41 M 26 68 H 37"
+                      Stroke="#9EC5F8"
+                      StrokeThickness="3"
+                      StrokeLineCap="Round" />
+
+                <!-- Líneas de páginas a la derecha -->
+                <Path Data="M 59 54 H 74 M 59 61 H 74 M 59 68 H 70"
+                      Stroke="#FFFFFF"
+                      StrokeThickness="3"
+                      StrokeLineCap="Round" />
+            </Grid>
+
+            <Label Text="PoliPréstamos"
+                   FontSize="30"
+                   FontAttributes="Bold"
+                   TextColor="White"
+                   HorizontalOptions="Center" />
+
+            <ActivityIndicator IsRunning="True"
+                               Color="#4FC3F7"
+                               HeightRequest="42"
+                               WidthRequest="42"
+                               Margin="0,12,0,0" />
+        </VerticalStackLayout>
+
+        <Label Grid.Row="1"
+               Text="Escuela Politécnica Nacional"
+               FontSize="13"
+               TextColor="#B8CEE8"
+               HorizontalOptions="Center"
+               Margin="0,0,0,16" />
+    </Grid>
+</ContentPage>

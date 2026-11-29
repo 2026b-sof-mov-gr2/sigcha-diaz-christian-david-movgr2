@@ -1,0 +1,291 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Proyectos\\Moviles\\PoliPrestamos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5A8F88F0-279E-48AB-80FF-A98A8802167F}|PoliPrestamos.csproj|c:\\proyectos\\moviles\\poliprestamos\\models\\prestamo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A8F88F0-279E-48AB-80FF-A98A8802167F}|PoliPrestamos.csproj|solutionrelative:models\\prestamo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A8F88F0-279E-48AB-80FF-A98A8802167F}|PoliPrestamos.csproj|c:\\proyectos\\moviles\\poliprestamos\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5A8F88F0-279E-48AB-80FF-A98A8802167F}|PoliPrestamos.csproj|solutionrelative:mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Proyectos\\Moviles\\PoliPrestamos\\obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A8F88F0-279E-48AB-80FF-A98A8802167F}|PoliPrestamos.csproj|c:\\proyectos\\moviles\\poliprestamos\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A8F88F0-279E-48AB-80FF-A98A8802167F}|PoliPrestamos.csproj|solutionrelative:app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A8F88F0-279E-48AB-80FF-A98A8802167F}|PoliPrestamos.csproj|c:\\proyectos\\moviles\\poliprestamos\\views\\formulariopage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A8F88F0-279E-48AB-80FF-A98A8802167F}|PoliPrestamos.csproj|solutionrelative:views\\formulariopage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A8F88F0-279E-48AB-80FF-A98A8802167F}|PoliPrestamos.csproj|c:\\proyectos\\moviles\\poliprestamos\\views\\formulariopage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5A8F88F0-279E-48AB-80FF-A98A8802167F}|PoliPrestamos.csproj|solutionrelative:views\\formulariopage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A8F88F0-279E-48AB-80FF-A98A8802167F}|PoliPrestamos.csproj|c:\\proyectos\\moviles\\poliprestamos\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A8F88F0-279E-48AB-80FF-A98A8802167F}|PoliPrestamos.csproj|solutionrelative:mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A8F88F0-279E-48AB-80FF-A98A8802167F}|PoliPrestamos.csproj|c:\\proyectos\\moviles\\poliprestamos\\views\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A8F88F0-279E-48AB-80FF-A98A8802167F}|PoliPrestamos.csproj|solutionrelative:views\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A8F88F0-279E-48AB-80FF-A98A8802167F}|PoliPrestamos.csproj|c:\\proyectos\\moviles\\poliprestamos\\views\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5A8F88F0-279E-48AB-80FF-A98A8802167F}|PoliPrestamos.csproj|solutionrelative:views\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A8F88F0-279E-48AB-80FF-A98A8802167F}|PoliPrestamos.csproj|c:\\proyectos\\moviles\\poliprestamos\\views\\cargapage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5A8F88F0-279E-48AB-80FF-A98A8802167F}|PoliPrestamos.csproj|solutionrelative:views\\cargapage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A8F88F0-279E-48AB-80FF-A98A8802167F}|PoliPrestamos.csproj|c:\\proyectos\\moviles\\poliprestamos\\services\\sqliteprestamoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A8F88F0-279E-48AB-80FF-A98A8802167F}|PoliPrestamos.csproj|solutionrelative:services\\sqliteprestamoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A8F88F0-279E-48AB-80FF-A98A8802167F}|PoliPrestamos.csproj|c:\\proyectos\\moviles\\poliprestamos\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5A8F88F0-279E-48AB-80FF-A98A8802167F}|PoliPrestamos.csproj|solutionrelative:app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A8F88F0-279E-48AB-80FF-A98A8802167F}|PoliPrestamos.csproj|c:\\proyectos\\moviles\\poliprestamos\\views\\cargapage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A8F88F0-279E-48AB-80FF-A98A8802167F}|PoliPrestamos.csproj|solutionrelative:views\\cargapage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A8F88F0-279E-48AB-80FF-A98A8802167F}|PoliPrestamos.csproj|c:\\proyectos\\moviles\\poliprestamos\\services\\nativefeedbackservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A8F88F0-279E-48AB-80FF-A98A8802167F}|PoliPrestamos.csproj|solutionrelative:services\\nativefeedbackservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A8F88F0-279E-48AB-80FF-A98A8802167F}|PoliPrestamos.csproj|c:\\proyectos\\moviles\\poliprestamos\\poliprestamos.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5A8F88F0-279E-48AB-80FF-A98A8802167F}|PoliPrestamos.csproj|solutionrelative:poliprestamos.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "App.g.i.cs",
+              "DocumentMoniker": "C:\\Proyectos\\Moviles\\PoliPrestamos\\obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "RelativeDocumentMoniker": "obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "ToolTip": "C:\\Proyectos\\Moviles\\PoliPrestamos\\obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "RelativeToolTip": "obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEQAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T00:02:25.499Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LoginPage.xaml",
+              "DocumentMoniker": "C:\\Proyectos\\Moviles\\PoliPrestamos\\Views\\LoginPage.xaml",
+              "RelativeDocumentMoniker": "Views\\LoginPage.xaml",
+              "ToolTip": "C:\\Proyectos\\Moviles\\PoliPrestamos\\Views\\LoginPage.xaml",
+              "RelativeToolTip": "Views\\LoginPage.xaml",
+              "ViewState": "AgIAAFwAAAAAAAAAAADwv3gAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-28T04:17:45.592Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LoginPage.xaml.cs",
+              "DocumentMoniker": "C:\\Proyectos\\Moviles\\PoliPrestamos\\Views\\LoginPage.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\LoginPage.xaml.cs",
+              "ToolTip": "C:\\Proyectos\\Moviles\\PoliPrestamos\\Views\\LoginPage.xaml.cs",
+              "RelativeToolTip": "Views\\LoginPage.xaml.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAADwvygAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T04:21:28.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Proyectos\\Moviles\\PoliPrestamos\\MainPage.xaml",
+              "RelativeDocumentMoniker": "MainPage.xaml",
+              "ToolTip": "C:\\Proyectos\\Moviles\\PoliPrestamos\\MainPage.xaml",
+              "RelativeToolTip": "MainPage.xaml",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAgwGcAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-28T04:22:04.937Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Proyectos\\Moviles\\PoliPrestamos\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "MainPage.xaml.cs",
+              "ToolTip": "C:\\Proyectos\\Moviles\\PoliPrestamos\\MainPage.xaml.cs",
+              "RelativeToolTip": "MainPage.xaml.cs",
+              "ViewState": "AgIAAIIAAAAAAAAAAAAwwJ4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T04:22:16.041Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FormularioPage.xaml.cs",
+              "DocumentMoniker": "C:\\Proyectos\\Moviles\\PoliPrestamos\\Views\\FormularioPage.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\FormularioPage.xaml.cs",
+              "ToolTip": "C:\\Proyectos\\Moviles\\PoliPrestamos\\Views\\FormularioPage.xaml.cs",
+              "RelativeToolTip": "Views\\FormularioPage.xaml.cs",
+              "ViewState": "AgIAAJoAAAAAAAAAAADwv7YAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T04:22:40.66Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FormularioPage.xaml",
+              "DocumentMoniker": "C:\\Proyectos\\Moviles\\PoliPrestamos\\Views\\FormularioPage.xaml",
+              "RelativeDocumentMoniker": "Views\\FormularioPage.xaml",
+              "ToolTip": "C:\\Proyectos\\Moviles\\PoliPrestamos\\Views\\FormularioPage.xaml",
+              "RelativeToolTip": "Views\\FormularioPage.xaml",
+              "ViewState": "AgIAAKoAAAAAAAAAAADwv8YAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-28T04:18:04.163Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Prestamo.cs",
+              "DocumentMoniker": "C:\\Proyectos\\Moviles\\PoliPrestamos\\Models\\Prestamo.cs",
+              "RelativeDocumentMoniker": "Models\\Prestamo.cs",
+              "ToolTip": "C:\\Proyectos\\Moviles\\PoliPrestamos\\Models\\Prestamo.cs",
+              "RelativeToolTip": "Models\\Prestamo.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAEwDYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T04:15:26.038Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Proyectos\\Moviles\\PoliPrestamos\\App.xaml.cs",
+              "RelativeDocumentMoniker": "App.xaml.cs",
+              "ToolTip": "C:\\Proyectos\\Moviles\\PoliPrestamos\\App.xaml.cs",
+              "RelativeToolTip": "App.xaml.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAuwAYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T04:23:11.605Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CargaPage.xaml",
+              "DocumentMoniker": "C:\\Proyectos\\Moviles\\PoliPrestamos\\Views\\CargaPage.xaml",
+              "RelativeDocumentMoniker": "Views\\CargaPage.xaml",
+              "ToolTip": "C:\\Proyectos\\Moviles\\PoliPrestamos\\Views\\CargaPage.xaml",
+              "RelativeToolTip": "Views\\CargaPage.xaml",
+              "ViewState": "AgIAAC8AAAAAAAAAAADwv0sAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-28T04:17:24.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SqlitePrestamoService.cs",
+              "DocumentMoniker": "C:\\Proyectos\\Moviles\\PoliPrestamos\\Services\\SqlitePrestamoService.cs",
+              "RelativeDocumentMoniker": "Services\\SqlitePrestamoService.cs",
+              "ToolTip": "C:\\Proyectos\\Moviles\\PoliPrestamos\\Services\\SqlitePrestamoService.cs",
+              "RelativeToolTip": "Services\\SqlitePrestamoService.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAADwv2AAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T04:16:00.613Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CargaPage.xaml.cs",
+              "DocumentMoniker": "C:\\Proyectos\\Moviles\\PoliPrestamos\\Views\\CargaPage.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\CargaPage.xaml.cs",
+              "ToolTip": "C:\\Proyectos\\Moviles\\PoliPrestamos\\Views\\CargaPage.xaml.cs",
+              "RelativeToolTip": "Views\\CargaPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T04:20:46.516Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Proyectos\\Moviles\\PoliPrestamos\\App.xaml",
+              "RelativeDocumentMoniker": "App.xaml",
+              "ToolTip": "C:\\Proyectos\\Moviles\\PoliPrestamos\\App.xaml",
+              "RelativeToolTip": "App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-28T04:23:08.841Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "NativeFeedbackService.cs",
+              "DocumentMoniker": "C:\\Proyectos\\Moviles\\PoliPrestamos\\Services\\NativeFeedbackService.cs",
+              "RelativeDocumentMoniker": "Services\\NativeFeedbackService.cs",
+              "ToolTip": "C:\\Proyectos\\Moviles\\PoliPrestamos\\Services\\NativeFeedbackService.cs",
+              "RelativeToolTip": "Services\\NativeFeedbackService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T04:16:11.889Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PoliPrestamos.csproj",
+              "DocumentMoniker": "C:\\Proyectos\\Moviles\\PoliPrestamos\\PoliPrestamos.csproj",
+              "RelativeDocumentMoniker": "PoliPrestamos.csproj",
+              "ToolTip": "C:\\Proyectos\\Moviles\\PoliPrestamos\\PoliPrestamos.csproj",
+              "RelativeToolTip": "PoliPrestamos.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-28T04:14:24.588Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
