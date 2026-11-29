@@ -98,8 +98,7 @@
               "RelativeToolTip": "obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAEQAAABEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-29T00:02:25.499Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-29T00:02:25.499Z"
             },
             {
               "$type": "Document",
@@ -111,8 +110,7 @@
               "RelativeToolTip": "Views\\LoginPage.xaml",
               "ViewState": "AgIAAFwAAAAAAAAAAADwv3gAAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-11-28T04:17:45.592Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-28T04:17:45.592Z"
             },
             {
               "$type": "Document",
@@ -124,8 +122,7 @@
               "RelativeToolTip": "Views\\LoginPage.xaml.cs",
               "ViewState": "AgIAAAwAAAAAAAAAAADwvygAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T04:21:28.898Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-28T04:21:28.898Z"
             },
             {
               "$type": "Document",
@@ -137,8 +134,7 @@
               "RelativeToolTip": "MainPage.xaml",
               "ViewState": "AgIAAGMAAAAAAAAAAAAgwGcAAAA0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-11-28T04:22:04.937Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-28T04:22:04.937Z"
             },
             {
               "$type": "Document",
@@ -150,8 +146,7 @@
               "RelativeToolTip": "MainPage.xaml.cs",
               "ViewState": "AgIAAIIAAAAAAAAAAAAwwJ4AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T04:22:16.041Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-28T04:22:16.041Z"
             },
             {
               "$type": "Document",
@@ -163,8 +158,7 @@
               "RelativeToolTip": "Views\\FormularioPage.xaml.cs",
               "ViewState": "AgIAAJoAAAAAAAAAAADwv7YAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T04:22:40.66Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-28T04:22:40.66Z"
             },
             {
               "$type": "Document",
@@ -176,8 +170,7 @@
               "RelativeToolTip": "Views\\FormularioPage.xaml",
               "ViewState": "AgIAAKoAAAAAAAAAAADwv8YAAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-11-28T04:18:04.163Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-28T04:18:04.163Z"
             },
             {
               "$type": "Document",
@@ -193,10 +186,6 @@
               "EditorCaption": ""
             },
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
-            },
-            {
               "$type": "Document",
               "DocumentIndex": 3,
               "Title": "App.xaml.cs",
@@ -206,8 +195,7 @@
               "RelativeToolTip": "App.xaml.cs",
               "ViewState": "AgIAAAUAAAAAAAAAAAAuwAYAAAAqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T04:23:11.605Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-28T04:23:11.605Z"
             },
             {
               "$type": "Document",
@@ -219,8 +207,7 @@
               "RelativeToolTip": "Views\\CargaPage.xaml",
               "ViewState": "AgIAAC8AAAAAAAAAAADwv0sAAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-11-28T04:17:24.866Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-28T04:17:24.866Z"
             },
             {
               "$type": "Document",
@@ -232,8 +219,7 @@
               "RelativeToolTip": "Services\\SqlitePrestamoService.cs",
               "ViewState": "AgIAAEQAAAAAAAAAAADwv2AAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T04:16:00.613Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-28T04:16:00.613Z"
             },
             {
               "$type": "Document",
@@ -282,6 +268,10 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
               "WhenOpened": "2026-11-28T04:14:24.588Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
             }
           ]
         }
